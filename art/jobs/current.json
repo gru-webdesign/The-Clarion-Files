@@ -1,0 +1,69 @@
+{
+ "batch": "pilot1",
+ "items": [
+  {
+   "id": "olsson_smg_7",
+   "prompt": "flat 2D cartoon illustration in the style of a modern adult animated spy TV series, clean bold black outlines, flat cel colors with one hard-edged shadow tone, realistic adult proportions, full body figure on plain pure white background, centered, detailed face, a 1970s Swedish man in his early 30s, shaggy brown hair, thick brown mustache, amber-tinted aviator glasses, tan denim jacket with cream sherpa collar, maroon polo shirt with navy and cream stripes, brown leather belt, faded blue jeans, brown lace-up work boots, holding a black submachine gun diagonally across his chest with both hands, tense expression",
+   "neg": "photo, photorealistic, 3d render, painting, sketch, extra limbs, extra fingers, extra arms, missing hands, deformed hands, two people, multiple people, text, watermark, logo, cropped, blurry, lowres, gradient background, shadow on floor, joints, mannequin",
+   "ref": "art/ref/olsson.png",
+   "pose": "art/pose/smg.png",
+   "seed": 7
+  },
+  {
+   "id": "olsson_smg_41",
+   "prompt": "flat 2D cartoon illustration in the style of a modern adult animated spy TV series, clean bold black outlines, flat cel colors with one hard-edged shadow tone, realistic adult proportions, full body figure on plain pure white background, centered, detailed face, a 1970s Swedish man in his early 30s, shaggy brown hair, thick brown mustache, amber-tinted aviator glasses, tan denim jacket with cream sherpa collar, maroon polo shirt with navy and cream stripes, brown leather belt, faded blue jeans, brown lace-up work boots, holding a black submachine gun diagonally across his chest with both hands, tense expression",
+   "neg": "photo, photorealistic, 3d render, painting, sketch, extra limbs, extra fingers, extra arms, missing hands, deformed hands, two people, multiple people, text, watermark, logo, cropped, blurry, lowres, gradient background, shadow on floor, joints, mannequin",
+   "ref": "art/ref/olsson.png",
+   "pose": "art/pose/smg.png",
+   "seed": 41
+  },
+  {
+   "id": "olsson_phone_7",
+   "prompt": "flat 2D cartoon illustration in the style of a modern adult animated spy TV series, clean bold black outlines, flat cel colors with one hard-edged shadow tone, realistic adult proportions, full body figure on plain pure white background, centered, detailed face, a 1970s Swedish man in his early 30s, shaggy brown hair, thick brown mustache, amber-tinted aviator glasses, tan denim jacket with cream sherpa collar, maroon polo shirt with navy and cream stripes, brown leather belt, faded blue jeans, brown lace-up work boots, holding a beige rotary telephone receiver to his ear with his right hand, talking, coiled cord hanging",
+   "neg": "photo, photorealistic, 3d render, painting, sketch, extra limbs, extra fingers, extra arms, missing hands, deformed hands, two people, multiple people, text, watermark, logo, cropped, blurry, lowres, gradient background, shadow on floor, joints, mannequin",
+   "ref": "art/ref/olsson.png",
+   "pose": "art/pose/phone.png",
+   "seed": 7
+  },
+  {
+   "id": "olsson_phone_41",
+   "prompt": "flat 2D cartoon illustration in the style of a modern adult animated spy TV series, clean bold black outlines, flat cel colors with one hard-edged shadow tone, realistic adult proportions, full body figure on plain pure white background, centered, detailed face, a 1970s Swedish man in his early 30s, shaggy brown hair, thick brown mustache, amber-tinted aviator glasses, tan denim jacket with cream sherpa collar, maroon polo shirt with navy and cream stripes, brown leather belt, faded blue jeans, brown lace-up work boots, holding a beige rotary telephone receiver to his ear with his right hand, talking, coiled cord hanging",
+   "neg": "photo, photorealistic, 3d render, painting, sketch, extra limbs, extra fingers, extra arms, missing hands, deformed hands, two people, multiple people, text, watermark, logo, cropped, blurry, lowres, gradient background, shadow on floor, joints, mannequin",
+   "ref": "art/ref/olsson.png",
+   "pose": "art/pose/phone.png",
+   "seed": 41
+  },
+  {
+   "id": "olsson_surrender_7",
+   "prompt": "flat 2D cartoon illustration in the style of a modern adult animated spy TV series, clean bold black outlines, flat cel colors with one hard-edged shadow tone, realistic adult proportions, full body figure on plain pure white background, centered, detailed face, a 1970s Swedish man in his early 30s, shaggy brown hair, thick brown mustache, amber-tinted aviator glasses, tan denim jacket with cream sherpa collar, maroon polo shirt with navy and cream stripes, brown leather belt, faded blue jeans, brown lace-up work boots, both hands raised high above his head in surrender, tired expression",
+   "neg": "photo, photorealistic, 3d render, painting, sketch, extra limbs, extra fingers, extra arms, missing hands, deformed hands, two people, multiple people, text, watermark, logo, cropped, blurry, lowres, gradient background, shadow on floor, joints, mannequin",
+   "ref": "art/ref/olsson.png",
+   "pose": "art/pose/surrender.png",
+   "seed": 7
+  },
+  {
+   "id": "olsson_surrender_41",
+   "prompt": "flat 2D cartoon illustration in the style of a modern adult animated spy TV series, clean bold black outlines, flat cel colors with one hard-edged shadow tone, realistic adult proportions, full body figure on plain pure white background, centered, detailed face, a 1970s Swedish man in his early 30s, shaggy brown hair, thick brown mustache, amber-tinted aviator glasses, tan denim jacket with cream sherpa collar, maroon polo shirt with navy and cream stripes, brown leather belt, faded blue jeans, brown lace-up work boots, both hands raised high above his head in surrender, tired expression",
+   "neg": "photo, photorealistic, 3d render, painting, sketch, extra limbs, extra fingers, extra arms, missing hands, deformed hands, two people, multiple people, text, watermark, logo, cropped, blurry, lowres, gradient background, shadow on floor, joints, mannequin",
+   "ref": "art/ref/olsson.png",
+   "pose": "art/pose/surrender.png",
+   "seed": 41
+  },
+  {
+   "id": "olsson_point_7",
+   "prompt": "flat 2D cartoon illustration in the style of a modern adult animated spy TV series, clean bold black outlines, flat cel colors with one hard-edged shadow tone, realistic adult proportions, full body figure on plain pure white background, centered, detailed face, a 1970s Swedish man in his early 30s, shaggy brown hair, thick brown mustache, amber-tinted aviator glasses, tan denim jacket with cream sherpa collar, maroon polo shirt with navy and cream stripes, brown leather belt, faded blue jeans, brown lace-up work boots, pointing forward with his left arm extended, shouting angrily",
+   "neg": "photo, photorealistic, 3d render, painting, sketch, extra limbs, extra fingers, extra arms, missing hands, deformed hands, two people, multiple people, text, watermark, logo, cropped, blurry, lowres, gradient background, shadow on floor, joints, mannequin",
+   "ref": "art/ref/olsson.png",
+   "pose": "art/pose/point.png",
+   "seed": 7
+  },
+  {
+   "id": "olsson_point_41",
+   "prompt": "flat 2D cartoon illustration in the style of a modern adult animated spy TV series, clean bold black outlines, flat cel colors with one hard-edged shadow tone, realistic adult proportions, full body figure on plain pure white background, centered, detailed face, a 1970s Swedish man in his early 30s, shaggy brown hair, thick brown mustache, amber-tinted aviator glasses, tan denim jacket with cream sherpa collar, maroon polo shirt with navy and cream stripes, brown leather belt, faded blue jeans, brown lace-up work boots, pointing forward with his left arm extended, shouting angrily",
+   "neg": "photo, photorealistic, 3d render, painting, sketch, extra limbs, extra fingers, extra arms, missing hands, deformed hands, two people, multiple people, text, watermark, logo, cropped, blurry, lowres, gradient background, shadow on floor, joints, mannequin",
+   "ref": "art/ref/olsson.png",
+   "pose": "art/pose/point.png",
+   "seed": 41
+  }
+ ]
+}
