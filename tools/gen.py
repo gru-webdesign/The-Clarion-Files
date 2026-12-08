@@ -8,7 +8,7 @@ items = [it for k, it in enumerate(job['items']) if k % nsh == shard]
 if not items: sys.exit(0)
 torch.set_num_threads(os.cpu_count())
 f16 = torch.float16
-adapter = T2IAdapter.from_pretrained('TencentARC/t2i-adapter-openpose-sdxl-1.0', torch_dtype=f16, variant='fp16')
+adapter = T2IAdapter.from_pretrained('TencentARC/t2i-adapter-openpose-sdxl-1.0', torch_dtype=f16)
 pipe = StableDiffusionXLAdapterPipeline.from_pretrained('stabilityai/stable-diffusion-xl-base-1.0', adapter=adapter,
         torch_dtype=f16, variant='fp16', use_safetensors=True)
 pipe.load_ip_adapter('h94/IP-Adapter', subfolder='sdxl_models', weight_name='ip-adapter-plus_sdxl_vit-h.safetensors',
