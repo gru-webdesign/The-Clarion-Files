@@ -45,10 +45,11 @@ jobs:
       - name: Grana out
         run: |
           B=$(python3 -c "import json;print(json.load(open('art/jobs/current.json'))['batch'])")
+          mkdir -p /tmp/res && find out -name '*.png' -exec cp {} /tmp/res/ \; ; ls -la /tmp/res
           git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
-          git fetch origin out || true
-          if git rev-parse --verify origin/out >/dev/null 2>&1; then git checkout -B out origin/out; else git checkout --orphan out; git rm -rf . -q; fi
-          mkdir -p "results/$B" && cp out/*.png "results/$B/" 2>/dev/null || true
-          ls "results/$B" | wc -l > "results/$B/COUNT"
+          git fetch origin out:refs/remotes/origin/out || true
+          if git rev-parse --verify origin/out >/dev/null 2>&1; then git checkout -f -B out origin/out; else git checkout --orphan out; git rm -rf . -q; fi
+          mkdir -p "results/$B" && cp /tmp/res/*.png "results/$B/" || true
+          ls "results/$B" > /tmp/list; mv /tmp/list "results/$B/LIST"
           git add -A results && git commit -m "Rezultati $B" || true
           git push origin out
