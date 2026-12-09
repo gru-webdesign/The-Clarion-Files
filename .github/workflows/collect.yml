@@ -1,0 +1,24 @@
+name: collect
+on:
+  workflow_dispatch:
+    inputs:
+      run_id: {description: "ID runa", required: true}
+      batch: {description: "Naziv serije", required: true}
+permissions: {contents: write, actions: read}
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: out, run-id: "${{ inputs.run_id }}", github-token: "${{ secrets.GITHUB_TOKEN }}"}
+      - run: |
+          B="${{ inputs.batch }}"
+          mkdir -p /tmp/res && find out -name '*.png' -exec cp {} /tmp/res/ \; ; ls -la /tmp/res
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git fetch origin out:refs/remotes/origin/out || true
+          if git rev-parse --verify origin/out >/dev/null 2>&1; then git checkout -f -B out origin/out; else git checkout --orphan out; git rm -rf . -q; fi
+          mkdir -p "results/$B" && cp /tmp/res/*.png "results/$B/" || true
+          ls "results/$B" > /tmp/list; mv /tmp/list "results/$B/LIST"
+          git add -A results && git commit -m "Rezultati $B" || true
+          git push origin out
